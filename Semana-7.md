@@ -145,7 +145,7 @@ https://github.com/nathanbelt23UniAndes/MISOTESTGRUPO31/issues
  |Escenarios con datos aleatorios |Escenarios con data pooling|Pseudo aleatorios|Gran Total|
  |--|--|--|--|
  |25|25|25|75|
- |Total 24|Total 24|Total 24| 75|
+ |Total 25|Total 25|Total 25| 75|
  
  |Escenarios con datos errados|Escenarios con normales|Gran Total|
  |--|--|--|
